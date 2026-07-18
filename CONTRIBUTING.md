@@ -12,10 +12,15 @@ Verfahren sind willkommen.
 
 ## Hinweise
 
-- Änderungen an `README.md` betreffen die technische Referenz (CC BY-SA 4.0).
-- Die Buchfassung unter `book/locked-out-book.docx` wird separat gepflegt
-  und nicht direkt über Pull Requests bearbeitet — inhaltliche Korrekturen
-  dort bitte als Issue melden.
+- Änderungen an `README.md` betreffen die technische Referenz (CC BY-NC-SA 4.0,
+  siehe [LICENSE](LICENSE)).
+- Der Leitfaden liegt in drei Sprachen vor: `README.md` (Deutsch, Original),
+  `README.en.md` (Englisch), `README.fr.md` (Französisch). Inhaltliche
+  Änderungen bitte zuerst in `README.md` vornehmen; Übersetzungs-Updates für
+  die anderen Sprachversionen sind als separater PR willkommen.
+- Die Buchfassung (docx) wird nicht im Repository getrackt, sondern nur als
+  Download-Anhang unter [Releases](../../releases) gepflegt — inhaltliche
+  Korrekturen dort bitte als Issue melden.
 - Neue Verfahren bitte mit der gleichen Sorgfalt dokumentieren wie bestehende
   Kapitel: Symptom, Ursache, Lösung, ggf. Praxishinweis zu typischen Fehlern.
 - Sicherheitsrelevante Verfahren (z. B. PSID Revert) nur für Geräte im

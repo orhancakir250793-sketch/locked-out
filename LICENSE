@@ -2,12 +2,12 @@ Locked Out — Wie man ein organisationsverwaltetes Notebook souverän zurückge
 
 Copyright (c) 2026 Orhan Cakir
 
-This work (the text, structure, and content of this repository, excluding the
-"book" folder as noted below) is licensed under the Creative Commons
-Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
+This work (the text, structure, and content of this repository) is licensed
+under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International License (CC BY-NC-SA 4.0).
 
 To view a copy of this license, visit:
-https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 
@@ -16,11 +16,14 @@ Summary (not a substitute for the full license):
 You are free to:
   - Share — copy and redistribute the material in any medium or format
   - Adapt — remix, transform, and build upon the material
-  for any purpose, even commercially.
 
 Under the following terms:
-  - Attribution — You must give appropriate credit, provide a link to the
-    license, and indicate if changes were made.
+  - Attribution — You must give appropriate credit to the author (Orhan
+    Cakir), provide a link to this license, and indicate if changes were
+    made.
+  - NonCommercial — You may not use the material for commercial purposes
+    without the author's prior permission (e.g. selling a derivative
+    guide, a book, or a paid course based on this content).
   - ShareAlike — If you remix, transform, or build upon the material, you
     must distribute your contributions under the same license as the
     original.
@@ -28,14 +31,20 @@ Under the following terms:
     measures that legally restrict others from doing anything the license
     permits.
 
+Note: GitHub's automatic "License" sidebar badge only recognizes a fixed
+list of software licenses (MIT, Apache, GPL, etc., plus CC0). Creative
+Commons attribution licenses like this one are not part of that list, so
+the sidebar may show no badge even though this file is fully valid and
+binding.
+
 ---
 
-Note on the book edition:
+Note on the printed/e-book edition:
 
-The file under `book/locked-out-book.docx` is a formatted book edition of
-the same underlying content. The underlying technical procedures are in the
-public domain; the specific presentation, structuring, and wording of the
-printed/e-book edition are subject to separate copyright and are not
-covered by the CC BY-SA 4.0 grant above. See the README for details.
+Formatted book editions of this content (distributed via GitHub Releases)
+are the same underlying content. The underlying technical procedures are
+in the public domain; the specific presentation, structuring, and wording
+of the printed/e-book edition remain subject to this same CC BY-NC-SA 4.0
+license and the attribution/noncommercial terms above.
 
-Full legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode

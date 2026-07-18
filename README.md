@@ -1,3 +1,5 @@
+🇩🇪 **Deutsch** | [🇬🇧 English](README.en.md) | [🇫🇷 Français](README.fr.md)
+
 # Locked Out
 
 ## Wie man ein organisationsverwaltetes Notebook souverän zurückgewinnt
@@ -16,7 +18,7 @@
 
 Dieses Werk dokumentiert reale technische Verfahren zur Wiederherstellung der vollen Verfügungsgewalt über ein rechtmäßig erworbenes Computersystem. Es richtet sich an IT-Fachleute, Sicherheitsforscher, Systemadministratoren und technisch versierte Endanwender.
 
-**Lizenz für die Quellfassung (GitHub):** Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+**Lizenz für die Quellfassung (GitHub):** Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) — siehe [LICENSE](LICENSE)
 
 **Buchausgabe:** Alle Rechte der gedruckten und digitalen Buchfassung vorbehalten. Die zugrundeliegenden technischen Verfahren sind gemeinfrei; die konkrete Darstellung, Strukturierung und Formulierung dieses Werks unterliegen dem Urheberrecht.
 
@@ -32,11 +34,11 @@ Der Grund ist selten ein Hardwaredefekt. Der Grund ist eine Kette von Sicherheit
 
 Für jemanden ohne tiefes technisches Wissen wirkt ein solches Gerät schlicht defekt. Es lässt sich nicht zurücksetzen, es lässt sich kein neues Betriebssystem installieren, und jede Einstellung trägt den entmutigenden Hinweis "wird von Ihrer Organisation verwaltet".
 
-Dieses Buch zeigt am durchgehenden Beispiel eines realen Geräts – eines Acer TravelMate P216-51-TCO aus einer Weiterbildungseinrichtung – wie man diese Kette systematisch und legal auflöst. Es ist kein theoretisches Werk. Jeder Schritt wurde an echter Hardware durchgeführt, jeder Fehler, der dabei auftrat, ist dokumentiert, und jede Sackgasse wird benannt, damit der Leser sie vermeiden kann.
+Dieser Leitfaden zeigt am durchgehenden Beispiel eines realen Geräts – eines Acer TravelMate P216-51-TCO aus einer Weiterbildungseinrichtung – wie man diese Kette systematisch und legal auflöst. Es ist kein theoretisches Werk. Jeder Schritt wurde an echter Hardware durchgeführt, jeder Fehler, der dabei auftrat, ist dokumentiert, und jede Sackgasse wird benannt, damit der Leser sie vermeiden kann.
 
-Der Anspruch ist doppelt: Das Buch soll dem Praktiker eine konkrete, nachvollziehbare Schritt-für-Schritt-Anleitung an die Hand geben. Gleichzeitig soll es die zugrundeliegenden Technologien so erklären, dass der Leser das Wissen auf andere Geräte und andere Hersteller übertragen kann. Wer die Konzepte hinter Intel VMD, TCG OPAL und Absolute Persistence verstanden hat, ist nicht mehr auf eine einzelne Anleitung angewiesen, sondern kann jede vergleichbare Sperrung selbständig analysieren.
+Der Anspruch ist doppelt: Der Leitfaden soll dem Praktiker eine konkrete, nachvollziehbare Schritt-für-Schritt-Anleitung an die Hand geben. Gleichzeitig soll es die zugrundeliegenden Technologien so erklären, dass der Leser das Wissen auf andere Geräte und andere Hersteller übertragen kann. Wer die Konzepte hinter Intel VMD, TCG OPAL und Absolute Persistence verstanden hat, ist nicht mehr auf eine einzelne Anleitung angewiesen, sondern kann jede vergleichbare Sperrung selbständig analysieren.
 
-Souveränität über die eigene Hardware ist keine Selbstverständlichkeit mehr. Dieses Buch ist ein Beitrag dazu, sie zurückzugewinnen.
+Souveränität über die eigene Hardware ist keine Selbstverständlichkeit mehr. Dieser Leitfaden ist ein Beitrag dazu, sie zurückzugewinnen.
 
 ---
 
@@ -73,17 +75,17 @@ Souveränität über die eigene Hardware ist keine Selbstverständlichkeit mehr.
 
 ## 1. Einleitung und Zielsetzung
 
-### 1.1 Für wen dieses Buch gedacht ist
+### 1.1 Für wen dieser Leitfaden gedacht ist
 
-Dieses Buch wendet sich an drei Lesergruppen. Erstens an IT-Dienstleister und Berater, die regelmäßig mit der Aufbereitung gebrauchter Unternehmenshardware konfrontiert sind. Zweitens an Sicherheitsforscher und Systemadministratoren, die die Mechanismen moderner Endpoint-Sicherheit aus der Perspektive der Wiederherstellung verstehen möchten. Drittens an technisch versierte Endanwender, die ein rechtmäßig erworbenes, aber gesperrtes Gerät in Betrieb nehmen wollen.
+Dieser Leitfaden wendet sich an drei Lesergruppen. Erstens an IT-Dienstleister und Berater, die regelmäßig mit der Aufbereitung gebrauchter Unternehmenshardware konfrontiert sind. Zweitens an Sicherheitsforscher und Systemadministratoren, die die Mechanismen moderner Endpoint-Sicherheit aus der Perspektive der Wiederherstellung verstehen möchten. Drittens an technisch versierte Endanwender, die ein rechtmäßig erworbenes, aber gesperrtes Gerät in Betrieb nehmen wollen.
 
-### 1.2 Was dieses Buch leistet
+### 1.2 Was dieser Leitfaden leistet
 
-Das Buch führt anhand eines durchgehenden, realen Fallbeispiels durch den vollständigen Prozess der Wiederherstellung. Es behandelt nicht nur den Erfolgspfad, sondern dokumentiert bewusst auch die Fehlversuche, da das Verständnis einer Sackgasse oft lehrreicher ist als die bloße Kenntnis der Lösung.
+Der Leitfaden führt anhand eines durchgehenden, realen Fallbeispiels durch den vollständigen Prozess der Wiederherstellung. Es behandelt nicht nur den Erfolgspfad, sondern dokumentiert bewusst auch die Fehlversuche, da das Verständnis einer Sackgasse oft lehrreicher ist als die bloße Kenntnis der Lösung.
 
-### 1.3 Was dieses Buch nicht leistet
+### 1.3 Was dieser Leitfaden nicht leistet
 
-Dieses Buch ist keine Anleitung zur Umgehung von Sicherheitsmechanismen an fremden Geräten. Es behandelt keine Verfahren, die ein gültiges BIOS-Supervisor-Passwort erraten, brechen oder durch Hardware-Manipulation des BIOS-Chips umgehen. Wo solche Verfahren existieren, werden sie der Vollständigkeit halber erwähnt, aber nicht ausgeführt, da sie auf einem eigenen Gerät schlicht nicht erforderlich sind.
+Dieser Leitfaden ist keine Anleitung zur Umgehung von Sicherheitsmechanismen an fremden Geräten. Es behandelt keine Verfahren, die ein gültiges BIOS-Supervisor-Passwort erraten, brechen oder durch Hardware-Manipulation des BIOS-Chips umgehen. Wo solche Verfahren existieren, werden sie der Vollständigkeit halber erwähnt, aber nicht ausgeführt, da sie auf einem eigenen Gerät schlicht nicht erforderlich sind.
 
 ---
 
@@ -95,7 +97,7 @@ Ist der Anwender rechtmäßiger und unbeschränkter Eigentümer des Geräts, so 
 
 Anders verhält es sich bei geleasten, gemieteten oder lediglich überlassenen Geräten, bei denen das Eigentum bei der Organisation verbleibt. Hier können die beschriebenen Eingriffe vertragswidrig oder strafbar sein.
 
-Im Zweifelsfall ist vor der Durchführung eine schriftliche Bestätigung der übergebenden Organisation einzuholen, dass das Gerät zur freien privaten Nutzung freigegeben ist. Das Beispielgerät dieses Buches wurde nach Abschluss eines Kurses ausdrücklich in das Eigentum des Teilnehmers übergeben.
+Im Zweifelsfall ist vor der Durchführung eine schriftliche Bestätigung der übergebenden Organisation einzuholen, dass das Gerät zur freien privaten Nutzung freigegeben ist. Das Beispielgerät dieses Leitfadens wurde nach Abschluss eines Kurses ausdrücklich in das Eigentum des Teilnehmers übergeben.
 
 ---
 
@@ -549,7 +551,7 @@ Schließlich gehört Geduld zur Methode. Einzelne Schritte dauern länger als er
 
 **diskpart.** Ein Windows-Kommandozeilenwerkzeug zur Verwaltung von Datenträgern und Partitionen. Im Installer über Shift + F10 erreichbar.
 
-**DXA.** Eine Maßeinheit in der Office-Dokumentenformatierung, 1440 DXA entsprechen einem Zoll. Für den Endanwender dieses Buches nicht relevant, hier nur der Vollständigkeit halber.
+**DXA.** Eine Maßeinheit in der Office-Dokumentenformatierung, 1440 DXA entsprechen einem Zoll. Für den Endanwender dieses Leitfadens nicht relevant, hier nur der Vollständigkeit halber.
 
 **F6flpy.** Historische Bezeichnung für ein Treiberpaket, das während der Windows-Installation manuell geladen wird. Der Name stammt von der Taste F6 älterer Windows-Installer.
 
@@ -563,7 +565,7 @@ Schließlich gehört Geduld zur Methode. Einzelne Schritte dauern länger als er
 
 **ISO.** Ein Disk-Image-Dateiformat, das den vollständigen Inhalt eines optischen Datenträgers oder Installationsmediums enthält. Muss korrekt auf ein bootfähiges Medium geschrieben werden.
 
-**Live-System.** Ein Betriebssystem, das vollständig von einem USB-Stick läuft, ohne installiert zu werden. Ubuntu Live wird in diesem Buch für den PSID-Revert genutzt.
+**Live-System.** Ein Betriebssystem, das vollständig von einem USB-Stick läuft, ohne installiert zu werden. Ubuntu Live wird in diesem Leitfaden für den PSID-Revert genutzt.
 
 **M.2.** Ein Formfaktor und Steckplatzstandard für SSDs. Die Bezeichnung 2280 gibt die Maße in Millimetern an (22 mm breit, 80 mm lang).
 
@@ -695,7 +697,9 @@ exit
 
 ## Über dieses Werk
 
-Dieses Buch entstand aus der vollständigen Dokumentation eines realen Wiederherstellungsprojekts. Jeder beschriebene Schritt, jeder Fehler und jede Lösung wurde an physischer Hardware durchgeführt und festgehalten. Die didaktische Aufbereitung folgt dem Anspruch, dem Leser nicht nur eine Anleitung, sondern übertragbares Verständnis zu vermitteln.
+Dieser Leitfaden entstand aus der vollständigen Dokumentation eines realen Wiederherstellungsprojekts. Jeder beschriebene Schritt, jeder Fehler und jede Lösung wurde an physischer Hardware durchgeführt und festgehalten. Die didaktische Aufbereitung folgt dem Anspruch, dem Leser nicht nur eine Anleitung, sondern übertragbares Verständnis zu vermitteln.
+
+Eine gedruckte und digitale Buchausgabe mit identischem Inhalt ist als [Release](../../releases) verfügbar (siehe Impressum oben zur separaten Lizenz der Buchfassung).
 
 Korrekturen, Ergänzungen weiterer Hardware-Modelle und zusätzliche Verfahren sind willkommen und können über das zugehörige Repository eingereicht werden.
 
